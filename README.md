@@ -1,6 +1,6 @@
 # OfferTrack · 秋招进度管理
 
-一个 **local-first** 的应届秋招进度管理工具：投递管道 Kanban + 笔试面试倒计时 + 每周备战打卡 + 月度总结。纯静态、零依赖，数据只保存在浏览器 `localStorage`，可直接部署到 GitHub Pages。
+一个 **local-first** 的应届秋招进度管理工具：投递管道看板 + 笔试面试倒计时 + 每周备战打卡 + 月度总结。纯静态、零依赖，数据保存在浏览器 `localStorage`，设置 Json 格式数据导出功能，可直接部署到 GitHub Pages。
 
 ## 功能
 
@@ -60,5 +60,4 @@ python -m http.server 7100
 
 - [ ] 账号与云同步（Supabase / LeanCloud）
 - [ ] Offer 对比卡（薪资 / 城市 / 匹配度打分）
-- [ ] 每周复盘自动生成
-- [ ] 数据洞察（转化率、投递节奏）
+- [ ] Agent 每周复盘自动生成与数据洞察（转化率、投递节奏）
