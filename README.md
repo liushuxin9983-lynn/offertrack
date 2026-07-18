@@ -11,6 +11,14 @@
 - **本月进度总结**：当月各周完成格点、全勤周数、月完成率
 - **导出 / 导入备份**：JSON 一键导出、随时恢复（换浏览器/换电脑必备）
 
+## 在线使用
+
+已部署到 GitHub Pages，打开即用：**[https://liushuxin9983-lynn.github.io/offertrack/](https://liushuxin9983-lynn.github.io/offertrack/)**
+
+- 不用注册、不用登录，数据只保存在你自己浏览器的 localStorage 里
+- 手机浏览器打开后可「添加到主屏幕」，像 App 一样使用（支持离线）
+- 换电脑 / 换浏览器前，记得先点页面右上角「导出备份」
+
 ## 本地运行
 
 无需构建，任选其一：
